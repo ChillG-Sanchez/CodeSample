@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ChillG\\Desktop\\OE\\PMP ZH2\\ZH2Gyak1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9911317E-346C-4496-B0BF-076DF0AF0921}|ZH2Gyak1.csproj|c:\\users\\chillg\\desktop\\oe\\pmp zh2\\zh2gyak1\\spaceship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9911317E-346C-4496-B0BF-076DF0AF0921}|ZH2Gyak1.csproj|solutionrelative:spaceship.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9911317E-346C-4496-B0BF-076DF0AF0921}|ZH2Gyak1.csproj|c:\\users\\chillg\\desktop\\oe\\pmp zh2\\zh2gyak1\\fleethandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9911317E-346C-4496-B0BF-076DF0AF0921}|ZH2Gyak1.csproj|solutionrelative:fleethandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9911317E-346C-4496-B0BF-076DF0AF0921}|ZH2Gyak1.csproj|c:\\users\\chillg\\desktop\\oe\\pmp zh2\\zh2gyak1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9911317E-346C-4496-B0BF-076DF0AF0921}|ZH2Gyak1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9911317E-346C-4496-B0BF-076DF0AF0921}|ZH2Gyak1.csproj|c:\\users\\chillg\\desktop\\oe\\pmp zh2\\zh2gyak1\\shipclasstype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9911317E-346C-4496-B0BF-076DF0AF0921}|ZH2Gyak1.csproj|solutionrelative:shipclasstype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9911317E-346C-4496-B0BF-076DF0AF0921}|ZH2Gyak1.csproj|c:\\users\\chillg\\desktop\\oe\\pmp zh2\\zh2gyak1\\crewstatustype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9911317E-346C-4496-B0BF-076DF0AF0921}|ZH2Gyak1.csproj|solutionrelative:crewstatustype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:823654606:0:{83107a3e-496a-485e-b455-16ddb978e55e}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FleetHandler.cs",
+              "DocumentMoniker": "C:\\Users\\ChillG\\Desktop\\OE\\PMP ZH2\\ZH2Gyak1\\FleetHandler.cs",
+              "RelativeDocumentMoniker": "FleetHandler.cs",
+              "ToolTip": "C:\\Users\\ChillG\\Desktop\\OE\\PMP ZH2\\ZH2Gyak1\\FleetHandler.cs",
+              "RelativeToolTip": "FleetHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T18:30:40.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Spaceship.cs",
+              "DocumentMoniker": "C:\\Users\\ChillG\\Desktop\\OE\\PMP ZH2\\ZH2Gyak1\\Spaceship.cs",
+              "RelativeDocumentMoniker": "Spaceship.cs",
+              "ToolTip": "C:\\Users\\ChillG\\Desktop\\OE\\PMP ZH2\\ZH2Gyak1\\Spaceship.cs",
+              "RelativeToolTip": "Spaceship.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAcwDMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:25:05.311Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CrewStatusType.cs",
+              "DocumentMoniker": "C:\\Users\\ChillG\\Desktop\\OE\\PMP ZH2\\ZH2Gyak1\\CrewStatusType.cs",
+              "RelativeDocumentMoniker": "CrewStatusType.cs",
+              "ToolTip": "C:\\Users\\ChillG\\Desktop\\OE\\PMP ZH2\\ZH2Gyak1\\CrewStatusType.cs",
+              "RelativeToolTip": "CrewStatusType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:22:48.335Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ShipClassType.cs",
+              "DocumentMoniker": "C:\\Users\\ChillG\\Desktop\\OE\\PMP ZH2\\ZH2Gyak1\\ShipClassType.cs",
+              "RelativeDocumentMoniker": "ShipClassType.cs",
+              "ToolTip": "C:\\Users\\ChillG\\Desktop\\OE\\PMP ZH2\\ZH2Gyak1\\ShipClassType.cs",
+              "RelativeToolTip": "ShipClassType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:20:48.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ChillG\\Desktop\\OE\\PMP ZH2\\ZH2Gyak1\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ChillG\\Desktop\\OE\\PMP ZH2\\ZH2Gyak1\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T17:00:36.167Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

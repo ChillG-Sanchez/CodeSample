@@ -1,0 +1,14 @@
+C:\Users\ChillG\Desktop\OE\PMP ZH2\ZH2Gyak1\obj\Debug\net9.0\ZH2Gyak1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ChillG\Desktop\OE\PMP ZH2\ZH2Gyak1\obj\Debug\net9.0\ZH2Gyak1.AssemblyInfoInputs.cache
+C:\Users\ChillG\Desktop\OE\PMP ZH2\ZH2Gyak1\obj\Debug\net9.0\ZH2Gyak1.AssemblyInfo.cs
+C:\Users\ChillG\Desktop\OE\PMP ZH2\ZH2Gyak1\obj\Debug\net9.0\ZH2Gyak1.csproj.CoreCompileInputs.cache
+C:\Users\ChillG\Desktop\OE\PMP ZH2\ZH2Gyak1\bin\Debug\net9.0\ZH2Gyak1.exe
+C:\Users\ChillG\Desktop\OE\PMP ZH2\ZH2Gyak1\bin\Debug\net9.0\ZH2Gyak1.deps.json
+C:\Users\ChillG\Desktop\OE\PMP ZH2\ZH2Gyak1\bin\Debug\net9.0\ZH2Gyak1.runtimeconfig.json
+C:\Users\ChillG\Desktop\OE\PMP ZH2\ZH2Gyak1\bin\Debug\net9.0\ZH2Gyak1.dll
+C:\Users\ChillG\Desktop\OE\PMP ZH2\ZH2Gyak1\bin\Debug\net9.0\ZH2Gyak1.pdb
+C:\Users\ChillG\Desktop\OE\PMP ZH2\ZH2Gyak1\obj\Debug\net9.0\ZH2Gyak1.dll
+C:\Users\ChillG\Desktop\OE\PMP ZH2\ZH2Gyak1\obj\Debug\net9.0\refint\ZH2Gyak1.dll
+C:\Users\ChillG\Desktop\OE\PMP ZH2\ZH2Gyak1\obj\Debug\net9.0\ZH2Gyak1.pdb
+C:\Users\ChillG\Desktop\OE\PMP ZH2\ZH2Gyak1\obj\Debug\net9.0\ZH2Gyak1.genruntimeconfig.cache
+C:\Users\ChillG\Desktop\OE\PMP ZH2\ZH2Gyak1\obj\Debug\net9.0\ref\ZH2Gyak1.dll
